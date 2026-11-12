@@ -1,0 +1,14 @@
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/bin/Debug/net10.0/C_sharp_test
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/bin/Debug/net10.0/C_sharp_test.deps.json
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/bin/Debug/net10.0/C_sharp_test.runtimeconfig.json
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/bin/Debug/net10.0/C_sharp_test.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/bin/Debug/net10.0/C_sharp_test.pdb
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/obj/Debug/net10.0/C_sharp_test.GeneratedMSBuildEditorConfig.editorconfig
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/obj/Debug/net10.0/C_sharp_test.AssemblyInfoInputs.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/obj/Debug/net10.0/C_sharp_test.AssemblyInfo.cs
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/obj/Debug/net10.0/C_sharp_test.csproj.CoreCompileInputs.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/obj/Debug/net10.0/C_sharp_test.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/obj/Debug/net10.0/refint/C_sharp_test.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/obj/Debug/net10.0/C_sharp_test.pdb
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/obj/Debug/net10.0/C_sharp_test.genruntimeconfig.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/C_sharp_test/obj/Debug/net10.0/ref/C_sharp_test.dll
