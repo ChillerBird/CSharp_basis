@@ -1,0 +1,15 @@
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/bin/Debug/net10.0/geluksgetal
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/bin/Debug/net10.0/geluksgetal.deps.json
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/bin/Debug/net10.0/geluksgetal.runtimeconfig.json
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/bin/Debug/net10.0/geluksgetal.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/bin/Debug/net10.0/geluksgetal.pdb
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/geluksgetal.GeneratedMSBuildEditorConfig.editorconfig
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/geluksgetal.AssemblyInfoInputs.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/geluksgetal.AssemblyInfo.cs
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/geluksgetal.csproj.CoreCompileInputs.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/geluksgetal.sourcelink.json
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/geluksgetal.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/refint/geluksgetal.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/geluksgetal.pdb
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/geluksgetal.genruntimeconfig.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksgetal/obj/Debug/net10.0/ref/geluksgetal.dll

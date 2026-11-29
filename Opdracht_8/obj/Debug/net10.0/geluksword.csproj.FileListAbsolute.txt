@@ -1,0 +1,15 @@
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/bin/Debug/net10.0/geluksword
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/bin/Debug/net10.0/geluksword.deps.json
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/bin/Debug/net10.0/geluksword.runtimeconfig.json
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/bin/Debug/net10.0/geluksword.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/bin/Debug/net10.0/geluksword.pdb
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/geluksword.GeneratedMSBuildEditorConfig.editorconfig
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/geluksword.AssemblyInfoInputs.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/geluksword.AssemblyInfo.cs
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/geluksword.csproj.CoreCompileInputs.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/geluksword.sourcelink.json
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/geluksword.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/refint/geluksword.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/geluksword.pdb
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/geluksword.genruntimeconfig.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/geluksword/obj/Debug/net10.0/ref/geluksword.dll
