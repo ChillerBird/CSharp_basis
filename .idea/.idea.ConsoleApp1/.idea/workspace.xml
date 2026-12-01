@@ -4,6 +4,7 @@
     <projectFile>C_sharp_test/C_sharp_test.csproj</projectFile>
     <projectFile>Opdracht_12/Opdracht_12.csproj</projectFile>
     <projectFile>Opdracht_13/Opdracht_13.csproj</projectFile>
+    <projectFile>Opdracht_14/Opdracht_14.csproj</projectFile>
     <projectFile>geluksgetal/geluksgetal.csproj</projectFile>
     <projectFile>geluksword/geluksword.csproj</projectFile>
     <projectFile>opdracht_6/opdracht_6.csproj</projectFile>
@@ -19,59 +20,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f07b2fb8-0c26-45be-9c63-b2ef8836e052" name="Changes" comment="opdracht 6 t/m 8 gemaakt">
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/Opdracht_13.csproj" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/Program.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/bin/Debug/net10.0/Opdracht_13" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/bin/Debug/net10.0/Opdracht_13.deps.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/bin/Debug/net10.0/Opdracht_13.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/bin/Debug/net10.0/Opdracht_13.pdb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/bin/Debug/net10.0/Opdracht_13.runtimeconfig.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.AssemblyInfo.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.AssemblyInfoInputs.cache" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.GlobalUsings.g.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.assets.cache" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.csproj.FileListAbsolute.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.genruntimeconfig.cache" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.pdb" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.sourcelink.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/apphost" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/ref/Opdracht_13.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/refint/Opdracht_13.dll" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Opdracht_13.csproj.nuget.dgspec.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Opdracht_13.csproj.nuget.g.props" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/Opdracht_13.csproj.nuget.g.targets" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/project.assets.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/project.nuget.cache" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/project.packagespec.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Opdracht_13/obj/rider.project.restore.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ConsoleApp1/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ConsoleApp1/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ConsoleApp1.sln" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp1.sln" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_11/obj/Debug/net10.0/Opdracht_11.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_11/obj/Debug/net10.0/Opdracht_11.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_11/obj/Debug/net10.0/Opdracht_11.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_11/obj/Debug/net10.0/Opdracht_11.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_12/bin/Debug/net10.0/Opdracht_12.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/bin/Debug/net10.0/Opdracht_12.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_12/bin/Debug/net10.0/Opdracht_12.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/bin/Debug/net10.0/Opdracht_12.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.sourcelink.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/ref/Opdracht_12.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/ref/Opdracht_12.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/refint/Opdracht_12.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/refint/Opdracht_12.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_7/obj/Debug/net10.0/Opdracht_7.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_7/obj/Debug/net10.0/Opdracht_7.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_7/obj/Debug/net10.0/Opdracht_7.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_7/obj/Debug/net10.0/Opdracht_7.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_8/obj/Debug/net10.0/Opdracht_8.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_8/obj/Debug/net10.0/Opdracht_8.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_8/obj/Debug/net10.0/Opdracht_8.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_8/obj/Debug/net10.0/Opdracht_8.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_9/obj/Debug/net10.0/Opdracht_9.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_9/obj/Debug/net10.0/Opdracht_9.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Opdracht_9/obj/Debug/net10.0/Opdracht_9.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_9/obj/Debug/net10.0/Opdracht_9.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/opdracht_6/obj/Debug/net10.0/opdracht_6.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/opdracht_6/obj/Debug/net10.0/opdracht_6.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/opdracht_6/obj/Debug/net10.0/opdracht_6.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/opdracht_6/obj/Debug/net10.0/opdracht_6.AssemblyInfoInputs.cache" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -200,7 +150,7 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.IDE.editor.colors&quot;
   }
 }</component>
-  <component name="RunManager" selected=".NET Project.Opdracht_13">
+  <component name="RunManager" selected=".NET Project.Opdracht_14">
     <configuration name="C_sharp_test" type="DotNetProject" factoryName=".NET Project">
       <option name="EXE_PATH" value="" />
       <option name="PROGRAM_PARAMETERS" value="" />
@@ -297,6 +247,27 @@
       <option name="RUNTIME_ARGUMENTS" value="" />
       <option name="AUTO_ATTACH_CHILDREN" value="0" />
       <option name="PROJECT_PATH" value="$PROJECT_DIR$/Opdracht_13/Opdracht_13.csproj" />
+      <option name="PROJECT_EXE_PATH_TRACKING" value="1" />
+      <option name="PROJECT_ARGUMENTS_TRACKING" value="1" />
+      <option name="PROJECT_WORKING_DIRECTORY_TRACKING" value="1" />
+      <option name="PROJECT_KIND" value="DotNetCore" />
+      <option name="PROJECT_TFM" value="" />
+      <method v="2">
+        <option name="Build" />
+      </method>
+    </configuration>
+    <configuration name="Opdracht_14" type="DotNetProject" factoryName=".NET Project">
+      <option name="EXE_PATH" value="" />
+      <option name="PROGRAM_PARAMETERS" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
+      <option name="USE_MONO" value="0" />
+      <option name="RUNTIME_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="PROJECT_PATH" value="$PROJECT_DIR$/Opdracht_14/Opdracht_14.csproj" />
       <option name="PROJECT_EXE_PATH_TRACKING" value="1" />
       <option name="PROJECT_ARGUMENTS_TRACKING" value="1" />
       <option name="PROJECT_WORKING_DIRECTORY_TRACKING" value="1" />
