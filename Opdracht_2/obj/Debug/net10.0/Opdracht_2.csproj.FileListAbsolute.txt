@@ -1,0 +1,15 @@
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/bin/Debug/net10.0/Opdracht_2
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/bin/Debug/net10.0/Opdracht_2.deps.json
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/bin/Debug/net10.0/Opdracht_2.runtimeconfig.json
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/bin/Debug/net10.0/Opdracht_2.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/bin/Debug/net10.0/Opdracht_2.pdb
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/Opdracht_2.GeneratedMSBuildEditorConfig.editorconfig
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfoInputs.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfo.cs
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/Opdracht_2.csproj.CoreCompileInputs.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/Opdracht_2.sourcelink.json
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/Opdracht_2.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/refint/Opdracht_2.dll
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/Opdracht_2.pdb
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/Opdracht_2.genruntimeconfig.cache
+/home/chillerbird/RiderProjects/ConsoleApp1/Opdracht_2/obj/Debug/net10.0/ref/Opdracht_2.dll
