@@ -1,9 +1,9 @@
 ﻿namespace Opdracht_15;
 class Program
 {
-    public static int Optellen(int getal1, int getal2)
+    public static int Optellen(int number1, int number2)
     {
-        return getal1 + getal2;
+        return number1 + number2;
     }
     
     static void Main(string[] args)

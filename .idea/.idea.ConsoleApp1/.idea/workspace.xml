@@ -8,6 +8,7 @@
     <projectFile>Opdracht_14/Opdracht_14.csproj</projectFile>
     <projectFile>Opdracht_15/Opdracht_15.csproj</projectFile>
     <projectFile>Opdracht_16/Opdracht_16.csproj</projectFile>
+    <projectFile>Opdracht_17/Opdracht_17.csproj</projectFile>
     <projectFile>Opdracht_2/Opdracht_2.csproj</projectFile>
     <projectFile>Opdracht_3/Opdracht_3.csproj</projectFile>
     <projectFile>Opdracht_4/Opdracht_4.csproj</projectFile>
@@ -29,6 +30,53 @@
     <list default="true" id="f07b2fb8-0c26-45be-9c63-b2ef8836e052" name="Changes" comment="opdracht 6 t/m 8 gemaakt">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ConsoleApp1/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ConsoleApp1/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ConsoleApp1.sln" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp1.sln" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_1/obj/Debug/net10.0/Opdracht_1.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_1/obj/Debug/net10.0/Opdracht_1.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_1/obj/Debug/net10.0/Opdracht_1.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_1/obj/Debug/net10.0/Opdracht_1.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_11/obj/Debug/net10.0/Opdracht_11.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_11/obj/Debug/net10.0/Opdracht_11.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_11/obj/Debug/net10.0/Opdracht_11.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_11/obj/Debug/net10.0/Opdracht_11.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_12/obj/Debug/net10.0/Opdracht_12.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_13/obj/Debug/net10.0/Opdracht_13.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_14/obj/Debug/net10.0/Opdracht_14.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_14/obj/Debug/net10.0/Opdracht_14.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_14/obj/Debug/net10.0/Opdracht_14.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_14/obj/Debug/net10.0/Opdracht_14.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/bin/Debug/net10.0/Opdracht_15.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/bin/Debug/net10.0/Opdracht_15.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/bin/Debug/net10.0/Opdracht_15.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/bin/Debug/net10.0/Opdracht_15.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/Opdracht_15.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/ref/Opdracht_15.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/ref/Opdracht_15.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/refint/Opdracht_15.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_15/obj/Debug/net10.0/refint/Opdracht_15.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_16/obj/Debug/net10.0/Opdracht_16.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_16/obj/Debug/net10.0/Opdracht_16.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_16/obj/Debug/net10.0/Opdracht_16.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_16/obj/Debug/net10.0/Opdracht_16.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_3/obj/Debug/net10.0/Opdracht_3.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_3/obj/Debug/net10.0/Opdracht_3.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_3/obj/Debug/net10.0/Opdracht_3.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_3/obj/Debug/net10.0/Opdracht_3.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_4/obj/Debug/net10.0/Opdracht_4.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_4/obj/Debug/net10.0/Opdracht_4.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_4/obj/Debug/net10.0/Opdracht_4.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_4/obj/Debug/net10.0/Opdracht_4.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_5/bin/Debug/net10.0/Opdracht_5.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_5/bin/Debug/net10.0/Opdracht_5.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_5/bin/Debug/net10.0/Opdracht_5.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_5/bin/Debug/net10.0/Opdracht_5.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/Opdracht_5.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/ref/Opdracht_5.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/ref/Opdracht_5.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/refint/Opdracht_5.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_5/obj/Debug/net10.0/refint/Opdracht_5.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_7/obj/Debug/net10.0/Opdracht_7.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_7/obj/Debug/net10.0/Opdracht_7.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_7/obj/Debug/net10.0/Opdracht_7.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_7/obj/Debug/net10.0/Opdracht_7.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_8/obj/Debug/net10.0/Opdracht_8.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_8/obj/Debug/net10.0/Opdracht_8.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_8/obj/Debug/net10.0/Opdracht_8.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_8/obj/Debug/net10.0/Opdracht_8.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_9/obj/Debug/net10.0/Opdracht_9.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_9/obj/Debug/net10.0/Opdracht_9.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_9/obj/Debug/net10.0/Opdracht_9.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_9/obj/Debug/net10.0/Opdracht_9.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/opdracht_6/obj/Debug/net10.0/opdracht_6.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/opdracht_6/obj/Debug/net10.0/opdracht_6.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/opdracht_6/obj/Debug/net10.0/opdracht_6.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/opdracht_6/obj/Debug/net10.0/opdracht_6.AssemblyInfoInputs.cache" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,65 +108,65 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000006051752" />
-      <entry key="MS500" value="1.0227183205831298" />
-      <entry key="S2" value="1.3882344375010565" />
-      <entry key="S5" value="1.684928911538809" />
-      <entry key="S10" value="1.8318354430931942" />
-      <entry key="S30" value="2.5441592974851024" />
-      <entry key="S60" value="4.896015766161984" />
-      <entry key="M2" value="9.01739389511402" />
-      <entry key="M5" value="18.631664830159416" />
-      <entry key="M10" value="35.37975614099825" />
-      <entry key="M15" value="48.46836948489591" />
-      <entry key="M30" value="70.30368127077226" />
-      <entry key="H1" value="92.38118722554023" />
-      <entry key="H2" value="142.06659971245315" />
-      <entry key="H4" value="250.04823786733738" />
-      <entry key="D1" value="800.4104203868206" />
-      <entry key="W1" value="1111.4459836126562" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000728168112" />
+      <entry key="S5" value="1.0016191198146716" />
+      <entry key="S10" value="1.0524213217774943" />
+      <entry key="S30" value="1.5838789128676554" />
+      <entry key="S60" value="2.1362809452230254" />
+      <entry key="M2" value="2.90678689556363" />
+      <entry key="M5" value="5.388088015842545" />
+      <entry key="M10" value="8.497054860569225" />
+      <entry key="M15" value="10.291915562896193" />
+      <entry key="M30" value="12.957737775964352" />
+      <entry key="H1" value="19.94560437895101" />
+      <entry key="H2" value="52.537342591826366" />
+      <entry key="H4" value="147.33020487075666" />
+      <entry key="D1" value="782.3242636271377" />
+      <entry key="W1" value="1216.1241391960496" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="9.883795996993807E-13" />
-      <entry key="MS500" value="0.003971776067546704" />
-      <entry key="S2" value="0.2510418858097433" />
-      <entry key="S5" value="0.5753054331682349" />
-      <entry key="S10" value="0.7584975114090621" />
-      <entry key="S30" value="0.9576783707252036" />
-      <entry key="S60" value="1.6344076712298017" />
-      <entry key="M2" value="3.957849021812908" />
-      <entry key="M5" value="8.868836295091967" />
-      <entry key="M10" value="13.140506469315314" />
-      <entry key="M15" value="15.649071067589848" />
-      <entry key="M30" value="19.335709814857886" />
-      <entry key="H1" value="22.428995028966025" />
-      <entry key="H2" value="27.904121551425128" />
-      <entry key="H4" value="41.67477716589101" />
-      <entry key="D1" value="140.57306173667817" />
-      <entry key="W1" value="201.5948637249253" />
+      <entry key="MS100" value="4.007523269414307E-157" />
+      <entry key="MS500" value="5.255030131508873E-32" />
+      <entry key="S2" value="1.5140624985004998E-8" />
+      <entry key="S5" value="7.448306180458323E-4" />
+      <entry key="S10" value="0.027291585114203838" />
+      <entry key="S30" value="0.30107609302693805" />
+      <entry key="S60" value="0.5489450125188314" />
+      <entry key="M2" value="0.77502740463808" />
+      <entry key="M5" value="1.5660263474798304" />
+      <entry key="M10" value="2.7834153244952082" />
+      <entry key="M15" value="3.529749590095466" />
+      <entry key="M30" value="4.609145043078229" />
+      <entry key="H1" value="6.344755507458083" />
+      <entry key="H2" value="12.522187901085351" />
+      <entry key="H4" value="27.877860479292103" />
+      <entry key="D1" value="138.8433857233941" />
+      <entry key="W1" value="220.82649140949417" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.939522754899773" />
-      <entry key="MS500" value="1.011238118317667" />
-      <entry key="S2" value="1.5700562138474035" />
-      <entry key="S5" value="2.19326328668871" />
-      <entry key="S10" value="2.54514491373904" />
-      <entry key="S30" value="3.4814660130729758" />
-      <entry key="S60" value="6.5081760721795545" />
-      <entry key="M2" value="12.942719721066624" />
-      <entry key="M5" value="27.46171374314634" />
-      <entry key="M10" value="48.48273365696753" />
-      <entry key="M15" value="64.08395742221468" />
-      <entry key="M30" value="89.61596768019537" />
-      <entry key="H1" value="114.79539415590372" />
-      <entry key="H2" value="169.9602659469797" />
-      <entry key="H4" value="291.71415951989013" />
-      <entry key="D1" value="940.9783213763723" />
-      <entry key="W1" value="1313.0397997619898" />
+      <entry key="MS100" value="0.0013810679320049757" />
+      <entry key="MS500" value="0.2679433656340733" />
+      <entry key="S2" value="0.7194668420988276" />
+      <entry key="S5" value="0.8785219404510305" />
+      <entry key="S10" value="1.0081225647914238" />
+      <entry key="S30" value="1.8336122532538532" />
+      <entry key="S60" value="2.646807172529107" />
+      <entry key="M2" value="3.6564863174367135" />
+      <entry key="M5" value="6.935993394854977" />
+      <entry key="M10" value="11.265445107613113" />
+      <entry key="M15" value="13.809212663762729" />
+      <entry key="M30" value="17.558893632263576" />
+      <entry key="H1" value="26.28504477673658" />
+      <entry key="H2" value="65.05451704464501" />
+      <entry key="H4" value="175.2022866781364" />
+      <entry key="D1" value="921.1626082023851" />
+      <entry key="W1" value="1436.9494900420261" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
-    <option name="selectedTabId" value="Toolset" />
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
@@ -141,6 +189,7 @@
     ".NET Project.Opdracht_15.executor": "Run",
     ".NET Project.Opdracht_16 (1).executor": "Run",
     ".NET Project.Opdracht_16.executor": "Run",
+    ".NET Project.Opdracht_17.executor": "Run",
     ".NET Project.Opdracht_2.executor": "Run",
     ".NET Project.Opdracht_3.executor": "Run",
     ".NET Project.Opdracht_4.executor": "Run",
@@ -169,7 +218,7 @@
     "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors"
   }
 }]]></component>
-  <component name="RunManager" selected=".NET Project.Opdracht_5">
+  <component name="RunManager" selected=".NET Project.Opdracht_17">
     <configuration name="C_sharp_test" type="DotNetProject" factoryName=".NET Project">
       <option name="EXE_PATH" value="" />
       <option name="PROGRAM_PARAMETERS" value="" />
@@ -376,6 +425,27 @@
       <option name="PROJECT_WORKING_DIRECTORY_TRACKING" value="1" />
       <option name="PROJECT_KIND" value="Unloaded" />
       <option name="PROJECT_TFM" value="net10.0" />
+      <method v="2">
+        <option name="Build" />
+      </method>
+    </configuration>
+    <configuration name="Opdracht_17" type="DotNetProject" factoryName=".NET Project">
+      <option name="EXE_PATH" value="" />
+      <option name="PROGRAM_PARAMETERS" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
+      <option name="USE_MONO" value="0" />
+      <option name="RUNTIME_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="PROJECT_PATH" value="$PROJECT_DIR$/Opdracht_17/Opdracht_17.csproj" />
+      <option name="PROJECT_EXE_PATH_TRACKING" value="1" />
+      <option name="PROJECT_ARGUMENTS_TRACKING" value="1" />
+      <option name="PROJECT_WORKING_DIRECTORY_TRACKING" value="1" />
+      <option name="PROJECT_KIND" value="DotNetCore" />
+      <option name="PROJECT_TFM" value="" />
       <method v="2">
         <option name="Build" />
       </method>
