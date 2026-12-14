@@ -12,6 +12,7 @@
     <projectFile>Opdracht_18/Opdracht_18.csproj</projectFile>
     <projectFile>Opdracht_19/Opdracht_19.csproj</projectFile>
     <projectFile>Opdracht_2/Opdracht_2.csproj</projectFile>
+    <projectFile>Opdracht_20/Opdracht_20.csproj</projectFile>
     <projectFile>Opdracht_3/Opdracht_3.csproj</projectFile>
     <projectFile>Opdracht_4/Opdracht_4.csproj</projectFile>
     <projectFile>Opdracht_5/Opdracht_5.csproj</projectFile>
@@ -32,7 +33,6 @@
     <list default="true" id="f07b2fb8-0c26-45be-9c63-b2ef8836e052" name="Changes" comment="opdracht 6 t/m 8 gemaakt">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ConsoleApp1/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ConsoleApp1/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ConsoleApp1.sln" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp1.sln" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ConsoleApp1.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/ConsoleApp1.sln.DotSettings.user" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Opdracht_1/obj/Debug/net10.0/Opdracht_1.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_1/obj/Debug/net10.0/Opdracht_1.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Opdracht_1/obj/Debug/net10.0/Opdracht_1.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_1/obj/Debug/net10.0/Opdracht_1.AssemblyInfoInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_10/obj/Debug/net10.0/Opdracht_10.AssemblyInfo.cs" afterDir="false" />
@@ -53,6 +53,15 @@
       <change beforePath="$PROJECT_DIR$/Opdracht_17/obj/Debug/net10.0/Opdracht_17.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_17/obj/Debug/net10.0/Opdracht_17.AssemblyInfoInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Opdracht_18/obj/Debug/net10.0/Opdracht_18.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_18/obj/Debug/net10.0/Opdracht_18.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Opdracht_18/obj/Debug/net10.0/Opdracht_18.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_18/obj/Debug/net10.0/Opdracht_18.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_19/bin/Debug/net10.0/Opdracht_19.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_19/bin/Debug/net10.0/Opdracht_19.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_19/bin/Debug/net10.0/Opdracht_19.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_19/bin/Debug/net10.0/Opdracht_19.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/Opdracht_19.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/ref/Opdracht_19.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/ref/Opdracht_19.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/refint/Opdracht_19.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_19/obj/Debug/net10.0/refint/Opdracht_19.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_2/obj/Debug/net10.0/Opdracht_2.AssemblyInfoInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Opdracht_3/obj/Debug/net10.0/Opdracht_3.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Opdracht_3/obj/Debug/net10.0/Opdracht_3.AssemblyInfo.cs" afterDir="false" />
@@ -102,61 +111,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000423210573883" />
-      <entry key="S5" value="1.037191337942777" />
-      <entry key="S10" value="1.5364579956815216" />
-      <entry key="S30" value="7.638540180154968" />
-      <entry key="S60" value="15.092367176163012" />
-      <entry key="M2" value="22.91443146776741" />
-      <entry key="M5" value="40.725283239952404" />
-      <entry key="M10" value="65.45068162488745" />
-      <entry key="M15" value="82.91171723759109" />
-      <entry key="M30" value="115.5836226281338" />
-      <entry key="H1" value="162.50524033048933" />
-      <entry key="H2" value="240.15481606898194" />
-      <entry key="H4" value="363.24879086556524" />
-      <entry key="D1" value="1081.309359659139" />
-      <entry key="W1" value="1633.5552241916835" />
+      <entry key="MS100" value="1.0000000064785604" />
+      <entry key="MS500" value="1.0325766844751165" />
+      <entry key="S2" value="1.7136783053800089" />
+      <entry key="S5" value="2.510916766513053" />
+      <entry key="S10" value="3.367342514946915" />
+      <entry key="S30" value="5.374276257208821" />
+      <entry key="S60" value="7.028223422850788" />
+      <entry key="M2" value="10.329296243653413" />
+      <entry key="M5" value="20.781431356035775" />
+      <entry key="M10" value="39.21718098391298" />
+      <entry key="M15" value="55.791169030623486" />
+      <entry key="M30" value="91.76850841654574" />
+      <entry key="H1" value="146.82122516458284" />
+      <entry key="H2" value="245.36663681499027" />
+      <entry key="H4" value="403.609985139577" />
+      <entry key="D1" value="1216.3501537885697" />
+      <entry key="W1" value="1853.6740256598855" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0571369910288044E-109" />
-      <entry key="MS500" value="1.6227104466446253E-22" />
-      <entry key="S2" value="5.246046431402444E-6" />
-      <entry key="S5" value="0.014874302250298389" />
-      <entry key="S10" value="0.24585197615445115" />
-      <entry key="S30" value="1.7773861174559402" />
-      <entry key="S60" value="2.970783053576505" />
-      <entry key="M2" value="3.9388999760663403" />
-      <entry key="M5" value="5.718583841143237" />
-      <entry key="M10" value="8.34197195639613" />
-      <entry key="M15" value="10.44422184893596" />
-      <entry key="M30" value="15.160203327806576" />
-      <entry key="H1" value="22.35730421357279" />
-      <entry key="H2" value="33.68791500179146" />
-      <entry key="H4" value="51.786744555688905" />
-      <entry key="D1" value="171.85627881761542" />
-      <entry key="W1" value="273.05125181282483" />
+      <entry key="MS100" value="3.462537038071801E-58" />
+      <entry key="MS500" value="3.2201706562901685E-12" />
+      <entry key="S2" value="0.0013514394450603114" />
+      <entry key="S5" value="0.08206698501508786" />
+      <entry key="S10" value="0.39076011328502236" />
+      <entry key="S30" value="1.3999337566298937" />
+      <entry key="S60" value="2.28806233215913" />
+      <entry key="M2" value="3.883884836231749" />
+      <entry key="M5" value="7.729508652356121" />
+      <entry key="M10" value="13.029500283510021" />
+      <entry key="M15" value="17.205110097774906" />
+      <entry key="M30" value="25.664231195662445" />
+      <entry key="H1" value="37.63567355133802" />
+      <entry key="H2" value="56.15255435817893" />
+      <entry key="H4" value="82.5496935864888" />
+      <entry key="D1" value="218.66831768678003" />
+      <entry key="W1" value="333.9414829823593" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.9995016538366123E-5" />
-      <entry key="MS500" value="0.11486411043488123" />
-      <entry key="S2" value="0.5822114104857309" />
-      <entry key="S5" value="0.8555990852237512" />
-      <entry key="S10" value="1.653605445215449" />
-      <entry key="S30" value="9.271542840896252" />
-      <entry key="S60" value="17.938389020410828" />
-      <entry key="M2" value="26.767509709687765" />
-      <entry key="M5" value="46.393285307347924" />
-      <entry key="M10" value="73.75488494369009" />
-      <entry key="M15" value="93.32285346021857" />
-      <entry key="M30" value="130.71577257413253" />
-      <entry key="H1" value="184.8387693341149" />
-      <entry key="H2" value="273.82390365890717" />
-      <entry key="H4" value="415.02136946266654" />
-      <entry key="D1" value="1253.1587139415044" />
-      <entry key="W1" value="1906.6049608163594" />
+      <entry key="MS100" value="0.9526380042156601" />
+      <entry key="MS500" value="1.0226049591962658" />
+      <entry key="S2" value="1.7107342752396602" />
+      <entry key="S5" value="2.58415269701097" />
+      <entry key="S10" value="3.7315347634111555" />
+      <entry key="S30" value="6.7345488298530665" />
+      <entry key="S60" value="9.283563353245153" />
+      <entry key="M2" value="14.18472215110666" />
+      <entry key="M5" value="28.478005654668127" />
+      <entry key="M10" value="52.2057011220367" />
+      <entry key="M15" value="72.9536428657191" />
+      <entry key="M30" value="117.39548785895862" />
+      <entry key="H1" value="184.42787848668488" />
+      <entry key="H2" value="301.4963071612194" />
+      <entry key="H4" value="486.1419277160838" />
+      <entry key="D1" value="1435.0103034716221" />
+      <entry key="W1" value="2187.6137376800016" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -171,50 +180,51 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;.NET Project.C_sharp_test.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_1.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_10.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_11.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_12.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_13.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_14.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_15.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_16 (1).executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_16.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_17.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_18.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_19.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_2.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_3.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_4.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_5.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_7.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.Opdracht_8.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.drankmaten.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.geluksgetal.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.geluksword.executor&quot;: &quot;Run&quot;,
-    &quot;.NET Project.opdracht_6.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;1&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.IDE.editor.colors&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    ".NET Project.C_sharp_test.executor": "Run",
+    ".NET Project.Opdracht_1.executor": "Run",
+    ".NET Project.Opdracht_10.executor": "Run",
+    ".NET Project.Opdracht_11.executor": "Run",
+    ".NET Project.Opdracht_12.executor": "Run",
+    ".NET Project.Opdracht_13.executor": "Run",
+    ".NET Project.Opdracht_14.executor": "Run",
+    ".NET Project.Opdracht_15.executor": "Run",
+    ".NET Project.Opdracht_16 (1).executor": "Run",
+    ".NET Project.Opdracht_16.executor": "Run",
+    ".NET Project.Opdracht_17.executor": "Run",
+    ".NET Project.Opdracht_18.executor": "Run",
+    ".NET Project.Opdracht_19.executor": "Run",
+    ".NET Project.Opdracht_2.executor": "Run",
+    ".NET Project.Opdracht_20.executor": "Run",
+    ".NET Project.Opdracht_3.executor": "Run",
+    ".NET Project.Opdracht_4.executor": "Run",
+    ".NET Project.Opdracht_5.executor": "Run",
+    ".NET Project.Opdracht_7.executor": "Run",
+    ".NET Project.Opdracht_8.executor": "Run",
+    ".NET Project.drankmaten.executor": "Run",
+    ".NET Project.geluksgetal.executor": "Run",
+    ".NET Project.geluksword.executor": "Run",
+    ".NET Project.opdracht_6.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "git.auto.fetch.suggestion.counter": "1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors"
   }
-}</component>
-  <component name="RunManager" selected=".NET Project.Opdracht_19">
+}]]></component>
+  <component name="RunManager" selected=".NET Project.Opdracht_20">
     <configuration name="C_sharp_test" type="DotNetProject" factoryName=".NET Project">
       <option name="EXE_PATH" value="" />
       <option name="PROGRAM_PARAMETERS" value="" />
@@ -500,6 +510,27 @@
       <option name="RUNTIME_ARGUMENTS" value="" />
       <option name="AUTO_ATTACH_CHILDREN" value="0" />
       <option name="PROJECT_PATH" value="$PROJECT_DIR$/Opdracht_2/Opdracht_2.csproj" />
+      <option name="PROJECT_EXE_PATH_TRACKING" value="1" />
+      <option name="PROJECT_ARGUMENTS_TRACKING" value="1" />
+      <option name="PROJECT_WORKING_DIRECTORY_TRACKING" value="1" />
+      <option name="PROJECT_KIND" value="DotNetCore" />
+      <option name="PROJECT_TFM" value="" />
+      <method v="2">
+        <option name="Build" />
+      </method>
+    </configuration>
+    <configuration name="Opdracht_20" type="DotNetProject" factoryName=".NET Project">
+      <option name="EXE_PATH" value="" />
+      <option name="PROGRAM_PARAMETERS" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
+      <option name="USE_MONO" value="0" />
+      <option name="RUNTIME_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="PROJECT_PATH" value="$PROJECT_DIR$/Opdracht_20/Opdracht_20.csproj" />
       <option name="PROJECT_EXE_PATH_TRACKING" value="1" />
       <option name="PROJECT_ARGUMENTS_TRACKING" value="1" />
       <option name="PROJECT_WORKING_DIRECTORY_TRACKING" value="1" />
